@@ -28,6 +28,8 @@ Task distribution:
 
 Project phase 2 and its requirements was discussed.
 Work breakdown was created.
+It was considered that it may be appropriate to put 1 person working on system architecture, 1 on use case diagrams, 3 on sequence diagrams, and 3 on class diagrams.
+Finally, it was determined that a more reasonable distribution of work was 1 person on system architecture, 5 on use cases and sequence diagrams, and 2 on class diagrams.
 
 Task distribution:
 - System architecture: James
