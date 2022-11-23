@@ -39,3 +39,40 @@ Task distribution:
 - Class Diagram: Christina, Divleen
 
 An internal delivery date of November 10 was set, to allow for time to make necessary changes before final deliverable is submitted.
+
+# Meeting #3 11/22/2022
+
+This meeting was a breakdown of the work for phase 3. We also discussed the instructions and what questions we had for the TA. The questions were recorded in an internal log. The discussion points and conclusions are as follows:
+
+* 2 people for GUI
+* 1 people for methods implementation
+* 1 sequence diagram for the whole project (not one from each section)
+* 2 people will do slides
+* 1 person(Christina) will implement behavior after Chad and Jan have finished UI in Figma
+* 1 person will do members contribution
+* We all have to agree on the percentage of the work
+* Subjective interpretation
+* Method implementation should just be behavior not actual code
+* Jan shows an example of click behavior in Figma
+* Divleen clarifies that the sequence just needs to take place, might not be ok with Figma
+* Jan will clarify with TA if what we have is going to be ok. 
+* Unclear on what implementation actually means
+* November 29th at 10pm for presentation practice
+* Inform team leader when you are done you part so revision can begin as early as possible
+
+Based on the above information the following task division was created:
+
+DIVLEEN: Summary of the project
+CHAD: User interface  +  Methods implementation
+JAN:User interface +  Methods implementation
+CHRISTINA: Methods implementation
+TONY: Members contribution summary table + member roles 
+GHAITH : slides
+XAVIER: slides
+JAMES: SLIDES 
+
+FINAL REVISION OF REPORT : CHRISTINA + GHAITH  + divleen 
+FINAL REVISION OF SLIDES : CHRISTINA
+PRESENTATION SPEAKERS: CHAD + JAMES 
+
+An internal delivery date of December 4 was set, to allow for time to make necessary changes before final deliverable is submitted.
