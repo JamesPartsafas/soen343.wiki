@@ -62,17 +62,17 @@ This meeting was a breakdown of the work for phase 3. We also discussed the inst
 
 Based on the above information the following task division was created:
 
-DIVLEEN: Summary of the project
-CHAD: User interface  +  Methods implementation
-JAN:User interface +  Methods implementation
-CHRISTINA: Methods implementation
-TONY: Members contribution summary table + member roles 
-GHAITH : slides
-XAVIER: slides
-JAMES: SLIDES 
+* DIVLEEN: Summary of the project
+* CHAD: User interface  +  Methods implementation
+* JAN:User interface +  Methods implementation
+* CHRISTINA: Methods implementation
+* TONY: Members contribution summary table + member roles 
+* GHAITH : slides
+* XAVIER: slides
+* JAMES: SLIDES 
 
-FINAL REVISION OF REPORT : CHRISTINA + GHAITH  + divleen 
-FINAL REVISION OF SLIDES : CHRISTINA
-PRESENTATION SPEAKERS: CHAD + JAMES 
+* FINAL REVISION OF REPORT : CHRISTINA + GHAITH  + divleen 
+* FINAL REVISION OF SLIDES : CHRISTINA
+* PRESENTATION SPEAKERS: CHAD + JAMES 
 
 An internal delivery date of December 4 was set, to allow for time to make necessary changes before final deliverable is submitted.
